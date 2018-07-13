@@ -2,8 +2,8 @@
 
 ### Information
 
-- [MultiQC Metric Information]
-- [Ontology]
-- [Architecture Design]
-- [Test Document]
-- [Documents]
+- [[MultiQC Metric Information]]
+- [[Ontology]]
+- [[Architecture Design]]
+- [[Test Document]]
+- [[Documents]]
