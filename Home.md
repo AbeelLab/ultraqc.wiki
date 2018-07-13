@@ -6,5 +6,3 @@
 - [[Ontology]]
 - [[Architecture Design]]
 - [[For Developers]]
-- [[Test Document]]
-- [[Documents]]
